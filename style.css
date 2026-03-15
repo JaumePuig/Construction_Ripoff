@@ -31,6 +31,7 @@ ul li {
   background-color: rgb(50, 50, 50);
   font-size: medium;
   height: 50px;
+  color: aliceblue;
 
   img {
     width: 30px;
@@ -207,5 +208,19 @@ ul li {
 .historyImg {
   img {
     height: 500px;
+  }
+}
+
+.footer_class {
+  margin-left: -8px;
+  margin-right: -8px;
+  margin-bottom: -8px;
+  background-color: rgb(50, 50, 50);
+  height: 50px;
+  color: aliceblue;
+
+  img {
+    width: 30px;
+    height: 30px;
   }
 }
